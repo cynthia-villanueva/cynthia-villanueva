@@ -1,8 +1,8 @@
 # Hi, I'm Cynthia Villanueva 👋
 
-Bilingual Business Intelligence Analyst in training with 14+ years of experience in executive operations, financial analysis, and real estate asset management. I've been working with data my whole career — from tracking student performance as a Teach for America corps member to managing a 9-unit multi-state real estate portfolio. Now I'm building the technical toolkit to match.
+Certified Bilingual Business Intelligence Analyst with 14+ years of experience in executive operations, financial analysis, and real estate asset management. I've been working with data my whole career — from tracking student performance as a Teach for America corps member to managing a 9-unit multi-state real estate portfolio. Now I'm building the technical toolkit to match.
 
-Currently completing **TripleTen's Business Intelligence Analytics Program**, with hands-on expertise in Tableau, SQL, and advanced spreadsheet analysis. Passionate about using data to help mission-driven organizations — especially in fintech and financial inclusion — make smarter, more informed decisions.
+Completed **TripleTen's Business Intelligence Analytics Program**, with hands-on expertise in Tableau, SQL, and advanced spreadsheet analysis. Passionate about using data to help mission-driven organizations — especially in fintech and financial inclusion — make smarter, more informed decisions.
 
 ---
 
